@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "9SOqrjLNggpFLDgsWh4nG"
+uri = "file://artifacts/mockup-sandbox/public/images/fixealo/banner1.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "5o2JFsYqNTWO0o-fmPfCc"
+uri = "file://artifacts/mockup-sandbox/public/images/fixealo/banner2.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "wle0j3XsnhXC_uTgPBhs0"
+uri = "file://artifacts/mockup-sandbox/public/images/fixealo/banner3.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "49Iwm1Jtsu5P8oogXs-Kw"
+uri = "file://artifacts/mockup-sandbox/public/images/fixealo/banner4.png"
+type = "image"
+title = "generated_image"

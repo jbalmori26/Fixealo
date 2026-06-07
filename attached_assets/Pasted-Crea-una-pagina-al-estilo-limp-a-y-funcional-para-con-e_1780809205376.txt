@@ -1,0 +1,138 @@
+Crea una pagina al estilo limpía y funcional para con el titulo "Fixealo", la pagina tiene que ser parecida en funcionalidad a mercado libre, donde las personas pueden publicar sus anuncios de servicios de construccion
+
+DISEÑO Y ESTETIUCA
+-Paleta de colores: Amarilo para la parte superior y la barra lateral derecha que sera el menu (#E6FF42), para el fondo un blanco (#F0F0F0) 
+- Tipografía:  Coolvetica en general menos el titulo y subtitulo del HEADER
+- Fotografía: Construciones, arquictetos o ingenieros, reparaciones de casas, acabados de trabajos de lujo e incluso profesionales como carpinteros, fontaneros. electricistas, etc trabajando
+- Animaciones suaves al hacer scroll con fade-in
+- Espaciado generoso entre secciones para respirar
+-Necesito que la pagina sea responsive
+-Que los botones tengan hover por un color del mismo pero mas claro 
+
+HEADER 
+-Paleta de colores: Amarilo (#E6FF42)
+-Me gustaria que llevara el Titulo que diga ("Fixealo") con la tipografia de Gentle Hearts, un subtitulo al lado que diga (""Cuando construimos, pensemos que construimos para siempre." – John Ruskin") con la tipografia de Rayetta Wegatta
+-Del lado drecho habra un boton que diga ("Sing Up") y otro boton al lado que diga ("Login"), esos botones no tendran funcionalidad por ahora.
+
+BODY 
+-Menu de imagenes al principio
+-Abajo del menu,  que se vean en los anuncios como una lista
+-Los anuncios salgan hasta un maximo de 15 que haga scroll y abajo una seleccion para ver las siguientes paginas, el tipico 1 2 3 4 ... 
+
+BOTON DE CREACION DE ANUNCIOS
+-El boton este en encima del menu del body, sin estorbar en medio de las imagenes, preferiblemente a un lado a la izq 
+-Este boton debera ser color Amarilo (#E6FF42), debe decir ("Crear Anuncio")
+-Debe redirigirte a la pagina de crear anuncio
+
+PAGINA DE CREAR ANUNCIO
+- Que puedas crear una publicacion y se cree en la pagina principal
+- Barras de escribir para personalizarlo con las siguientes cosas
+TITULO
+NOMBRE DE COMPAÑIA
+DESCRIPCION 
+PRECIOS APROX
+NUMERO DE CONTACTO
+FOTOS A SUBIR:
+Que se puedan subir fotos al anuncio y luego estas se vean en el ANUNCIOS BODY 
+-Barra de seleccion con los siguientes categorias:
+Albañil
+Arquitecto
+Ayudante de Construcción
+Carpintero
+Cerrajero
+Constructor de Piscinas
+Dibujante Técnico / Operador CAD
+Diseñador de Iluminación
+Diseñador de Interiores
+Ebanista
+Electricista
+Encofrador
+Especialista en Aislamiento
+Especialista en Climatización (HVAC)
+Especialista en Decks y Terrazas
+Estucador / Empastador
+Ferrallista / Armador
+Herrero
+Impermeabilizador
+Ingeniero Civil
+Instalador de Drywall (Tablarroquero / Yesero)
+Instalador de Gas
+Instalador de Pisos (Ceramiquero)
+Instalador de Sistemas de Riego
+Jardinero
+Maestro de Obra
+Operador de Maquinaria Pesada
+Paisajista (Diseñador de Exteriores)
+Parquetero
+Personal de Limpieza de Obra
+Pintor
+Plomero / Fontanero
+Restaurador
+Soldador
+Techador
+Técnico de Mantenimiento de Piscinas
+Técnico en Domótica (Casas Inteligentes)
+Topógrafo
+-Al final un boton abajo que diga ("Publicar") con el color 
+- Que en esta barra se pueden elegir hasta 5 de estas y que se conecten con el "MENU DE BARRA LATERAL IZQUIERDA" para que cuando se seleccione una en el menu salgan estos anuncios, miralo como que son categorias para separar auncios
+
+ANUNCIOS BODY
+-Deben salir abajo del menu
+-En orden de publicacion 
+Los anuncios deben verse:
+-Con borde negro
+-Rectangulares 
+-Imagen a la izquierda
+-Que tengan toda esta informacion:
+ TITULO
+NOMBRE DE COMPAÑIA
+DESCRIPCION 
+PRECIOS APROX
+NUMERO DE CONTACTO
+CATEGORIAS
+-Los anuncios salgan hasta un maximo de 15 que haga scroll y abajo una seleccion para ver las siguientes paginas, el tipico 1 2 3 4 ... 
+
+
+MENU DE BARRA LATERAL IZQUIERDA
+- Cuando el mouse se asome del lado izquierdo de la pagina aproximadamente 2rem quiero que aparezca una barra lateral y que esa ocupe solo un 1/8 de la pantalla, mostrando todos los servicios que esten enlazados con la parte de categorias, que cuando se de click a una lleve a todos los anuncios creados de esa categoria en tiempo real y que la lista siempre se muestre en orden alfabetico.  Pondre la lista de los servicios aqui 
+
+Albañil
+Arquitecto
+Ayudante de Construcción
+Carpintero
+Cerrajero
+Constructor de Piscinas
+Dibujante Técnico / Operador CAD
+Diseñador de Iluminación
+Diseñador de Interiores
+Ebanista
+Electricista
+Encofrador
+Especialista en Aislamiento
+Especialista en Climatización (HVAC)
+Especialista en Decks y Terrazas
+Estucador / Empastador
+Ferrallista / Armador
+Herrero
+Impermeabilizador
+Ingeniero Civil
+Instalador de Drywall (Tablarroquero / Yesero)
+Instalador de Gas
+Instalador de Pisos (Ceramiquero)
+Instalador de Sistemas de Riego
+Jardinero
+Maestro de Obra
+Operador de Maquinaria Pesada
+Paisajista (Diseñador de Exteriores)
+Parquetero
+Personal de Limpieza de Obra
+Pintor
+Plomero / Fontanero
+Restaurador
+Soldador
+Techador
+Técnico de Mantenimiento de Piscinas
+Técnico en Domótica (Casas Inteligentes)
+Topógrafo
+
+-Que cada vez que den click a cualquiera aparezcan los anuncios solo con la categoria seleccionada
