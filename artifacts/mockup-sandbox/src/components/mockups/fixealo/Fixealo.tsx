@@ -354,7 +354,7 @@ export function Fixealo() {
             <div style={{ position: "relative", marginBottom: "32px" }}>
               <div style={{ display: "flex", alignItems: "flex-start", gap: "20px" }}>
                 {/* Crear Anuncio Button */}
-                <div style={{ paddingTop: "8px", flexShrink: 0 }}>
+                <div style={{ paddingTop: "8px", flexShrink: 0, display: "flex", flexDirection: "column", gap: "10px" }}>
                   <button
                     onClick={() => setPage("create")}
                     style={{
@@ -369,6 +369,20 @@ export function Fixealo() {
                   >
                     <span style={{ fontSize: "22px" }}>+</span>
                     Crear Anuncio
+                  </button>
+                  <button
+                    style={{
+                      background: YELLOW, border: "2px solid #111", borderRadius: "8px",
+                      padding: "14px 20px", fontFamily: "'Nunito', sans-serif", fontWeight: 800,
+                      fontSize: "15px", cursor: "pointer", whiteSpace: "nowrap",
+                      boxShadow: "3px 3px 0 #111", transition: "all 0.15s",
+                      display: "flex", flexDirection: "column", alignItems: "center", gap: "4px",
+                    }}
+                    onMouseEnter={e => { (e.currentTarget as HTMLButtonElement).style.background = YELLOW_HOVER; (e.currentTarget as HTMLButtonElement).style.transform = "translate(-1px,-1px)"; }}
+                    onMouseLeave={e => { (e.currentTarget as HTMLButtonElement).style.background = YELLOW; (e.currentTarget as HTMLButtonElement).style.transform = "translate(0,0)"; }}
+                  >
+                    <span style={{ fontSize: "22px" }}>🏢</span>
+                    Mi Negocio
                   </button>
                 </div>
 
